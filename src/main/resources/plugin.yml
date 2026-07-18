@@ -1,0 +1,8 @@
+name: Minim
+version: '${version}'
+
+main: com.ePirate163.minim.Minim
+api-version: '1.13'
+load: POSTWORLD
+
+
